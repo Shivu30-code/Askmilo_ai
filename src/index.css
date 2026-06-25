@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+.app{
+    background-color: rgb(11, 11, 11);
+    color: white;
+    
+}
+button{
+    /* margin: 5px; */
+    /* font-size: 15px;
+    font-weight:600; */
+    background-color: #AAC528
+}
+.logo{
+    width: 68px;
+    height: 68px;
+    /* margin-top: 8px; */
+}
+.home{
+   color: #AAC528
+}
+
+.h1{
+    /* font-family:'Poppins,sans-erif'; */
+    font-size: 54px;
+    font-weight: 700;
+}
+.text{
+    font-size: 23px;
+    margin-top: 15px;
+}
+.btn{
+    font-size: 24px;
+}
+.i{
+    width:550px;
+    margin-right: 400px;
+}
+h1{
+    align-items: center;
+}
+.fot-logo{
+    height: 85px;
+    width: 85px;
+}
+h3{
+    color: #AAC528;
+    font-weight: bold;
+    font-size: 18px;
+}
+/* .nav{
+    background-color: #AAC528;
+} */
+.cont{
+    background-color: rgb(11, 11, 11);
+    color:white;
+}
+.bt{
+    background-color: #8a9e28;
+    font-size: 18px;
+    font-family: 400;
+}
+.bt:hover{
+    transition: ease-in-out;
+    transition-duration: 300;
+    background-color: #AAC528;
+}
+.nl{
+    left: 6px;
+}
+.span{
+    color: #8a9e28;
+}
+
+/* .Price-img{
+    width: 200%;
+} */
+/* img{
+    size: 30px;
+} */
+
